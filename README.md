@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36607738/README.md)
 # Attendance Tracker & Shortage Predictor
 
 A simple command-line Python tool that tracks subject-wise attendance and tells you how many classes you must attend (or can safely miss) to stay at 75%.
